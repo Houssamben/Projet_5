@@ -1,0 +1,27 @@
+Subject: Dépôt des data sources DCP sur le COS : une version unique par table
+
+Bonjour à tous,
+
+Vous souhaitez déposer dans un même dossier du COS IBM plusieurs photos mensuelles d'une même table, avec des schémas différents (colonnes ajoutées, renommées…), et laisser chaque use case récupérer la dernière version. Je voudrais partager notre position sur ce point.
+
+Selon les bonnes pratiques data, une data source partagée doit exposer une seule version de référence, utilisée par tous les use cases (single source of truth). La gestion des versions et des évolutions de schéma relève du producteur de la donnée, pas de chaque consommateur.
+
+Pourquoi gérer cela au niveau des use cases pose problème :
+- Duplication : chaque use case devrait développer et maintenir sa propre logique de sélection de version.
+- Incohérence : deux use cases peuvent lire des versions différentes de la même table et produire des résultats divergents.
+- Fragilité : dans Dataiku, un dataset lit les fichiers d'un dossier avec un schéma unique. Des fichiers aux schémas différents dans le même dossier entraînent des erreurs ou des colonnes mal alignées.
+- Maintenance : chaque changement de schéma impacte tous les flows, sans visibilité ni préavis.
+- Gouvernance : perte de traçabilité sur la version réellement utilisée.
+
+Proposition :
+1. Un dossier = une table = un schéma stable.
+2. Historique mensuel : un sous-dossier par mois (ex. /2026-12/), tous avec le même schéma. Dataiku pourra les exploiter via le partitionnement.
+3. Si l'historique n'est pas utile aux use cases : seule la dernière version est déposée dans le dossier de référence, l'historique étant archivé dans un dossier séparé.
+4. Évolutions de schéma gérées en amont par DCP, de préférence rétrocompatibles (ajout de colonnes, pas de renommage). En cas de rupture inévitable : nouvelle version explicite (ex. table_v2) dans un dossier dédié, annoncée à l'avance avec une période de transition.
+
+Ce fonctionnement garantit des flux stables, des résultats cohérents entre use cases et une maintenance centralisée.
+
+Je vous propose un point rapide pour le valider ensemble.
+
+Cordialement,
+[Prénom Nom]
