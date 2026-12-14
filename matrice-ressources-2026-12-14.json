@@ -1,0 +1,680 @@
+{
+  "settings": {
+    "w": {
+      "prio": 35,
+      "raf": 20,
+      "staff": 15,
+      "team": 10,
+      "fit": 20,
+      "comp": 15
+    }
+  },
+  "resources": [
+    {
+      "sub": "",
+      "sen": "",
+      "cap": "100",
+      "id": "MBA",
+      "name": "MBA",
+      "skills": {
+        "de": true,
+        "mlops": false,
+        "api": false
+      }
+    },
+    {
+      "sub": "",
+      "sen": "",
+      "cap": "100",
+      "id": "HKI",
+      "name": "HKI",
+      "skills": {
+        "de": false,
+        "mlops": false,
+        "api": false
+      }
+    },
+    {
+      "sub": "",
+      "sen": "",
+      "cap": "100",
+      "id": "TRR",
+      "name": "TRR",
+      "skills": {
+        "de": false,
+        "mlops": false,
+        "api": false
+      }
+    },
+    {
+      "sub": "",
+      "sen": "",
+      "cap": "100",
+      "id": "HBO",
+      "name": "HBO",
+      "skills": {
+        "de": false,
+        "mlops": false,
+        "api": false
+      }
+    },
+    {
+      "sub": "",
+      "sen": "Junior",
+      "cap": "100",
+      "id": "AKL",
+      "name": "AKL",
+      "skills": {
+        "de": true,
+        "mlops": false,
+        "api": false
+      }
+    },
+    {
+      "sub": "",
+      "sen": "",
+      "cap": "100",
+      "id": "MSBT",
+      "name": "MSBT",
+      "skills": {
+        "de": false,
+        "mlops": false,
+        "api": false
+      }
+    },
+    {
+      "sub": "07/1?",
+      "sen": "",
+      "cap": "100",
+      "id": "HME",
+      "name": "HME",
+      "skills": {
+        "de": false,
+        "mlops": false,
+        "api": false
+      }
+    },
+    {
+      "sub": "",
+      "sen": "",
+      "cap": "100",
+      "id": "MYA",
+      "name": "MYA",
+      "skills": {
+        "de": false,
+        "mlops": false,
+        "api": false
+      }
+    },
+    {
+      "sub": "",
+      "sen": "",
+      "cap": "100",
+      "id": "MHI",
+      "name": "MHI",
+      "skills": {
+        "de": false,
+        "mlops": false,
+        "api": false
+      }
+    },
+    {
+      "sub": "",
+      "sen": "",
+      "cap": "100",
+      "id": "YJA",
+      "name": "YJA",
+      "skills": {
+        "de": false,
+        "mlops": false,
+        "api": false
+      }
+    }
+  ],
+  "projects": [
+    {
+      "name": "Yelda",
+      "bold": true,
+      "p": "1",
+      "dm": "",
+      "dmHl": false,
+      "rafPct": "",
+      "rafJ": "16",
+      "tdf": false,
+      "tic": "Tic",
+      "d": "",
+      "cplx": "",
+      "api": false,
+      "ml": false,
+      "comment": "Faire la demande de création de projet GIT/Devops. Réunions pour monter la base PSQL et droits à dem… ouverture APIM à réaliser",
+      "hl": "",
+      "id": "p1",
+      "a": {
+        "AKL": "L",
+        "HBO": "X",
+        "MSBT": "X"
+      },
+      "c": {}
+    },
+    {
+      "name": "Data Dictionary SRW",
+      "bold": true,
+      "p": "7",
+      "dm": "PQC",
+      "dmHl": false,
+      "rafPct": "",
+      "rafJ": "",
+      "tdf": true,
+      "tic": "",
+      "d": "",
+      "cplx": "",
+      "api": false,
+      "ml": false,
+      "comment": "Tâches ML si possible pour aider l'automatisation -",
+      "hl": "",
+      "id": "p2",
+      "a": {
+        "YJA": "L",
+        "MBA": "X"
+      },
+      "c": {}
+    },
+    {
+      "name": "Atelier Framework DLP Utilities pour compréhension et pistes d'améliorations",
+      "bold": true,
+      "p": "3",
+      "dm": "ZAR",
+      "dmHl": false,
+      "rafPct": "",
+      "rafJ": "",
+      "tdf": true,
+      "tic": "",
+      "d": "",
+      "cplx": "",
+      "api": false,
+      "ml": false,
+      "comment": "",
+      "hl": "",
+      "id": "p3",
+      "a": {
+        "MYA": "L",
+        "HBO": "X"
+      },
+      "c": {}
+    },
+    {
+      "name": "AFC Phase 1",
+      "bold": true,
+      "p": "99",
+      "dm": "PLE",
+      "dmHl": false,
+      "rafPct": "",
+      "rafJ": "49",
+      "tdf": false,
+      "tic": "",
+      "d": "",
+      "cplx": "",
+      "api": false,
+      "ml": false,
+      "comment": "",
+      "hl": "",
+      "id": "p4",
+      "a": {
+        "MHI": "L",
+        "TRR": "X",
+        "MSBT": "X"
+      },
+      "c": {}
+    },
+    {
+      "name": "FDJ - Initialisation suite aux ressources crées (en cours)",
+      "bold": true,
+      "p": "4",
+      "dm": "JLQ",
+      "dmHl": false,
+      "rafPct": "",
+      "rafJ": "45",
+      "tdf": false,
+      "tic": "",
+      "d": "",
+      "cplx": "",
+      "api": false,
+      "ml": false,
+      "comment": "+ Reprise de l'existant",
+      "hl": "",
+      "id": "p5",
+      "a": {
+        "MBA": "L",
+        "MYA": "X"
+      },
+      "c": {}
+    },
+    {
+      "name": "NTO - Initialisation suite aux ressources crées (à venir)",
+      "bold": true,
+      "p": "5",
+      "dm": "TWT",
+      "dmHl": false,
+      "rafPct": "",
+      "rafJ": "50",
+      "tdf": false,
+      "tic": "",
+      "d": "",
+      "cplx": "",
+      "api": false,
+      "ml": false,
+      "comment": "",
+      "hl": "",
+      "id": "p6",
+      "a": {
+        "TRR": "L",
+        "MBA": "X"
+      },
+      "c": {}
+    },
+    {
+      "name": "Migration As Code",
+      "bold": true,
+      "p": "6",
+      "dm": "ZAR",
+      "dmHl": true,
+      "rafPct": "",
+      "rafJ": "",
+      "tdf": true,
+      "tic": "",
+      "d": "",
+      "cplx": "",
+      "api": false,
+      "ml": false,
+      "comment": "",
+      "hl": "",
+      "id": "p7",
+      "a": {
+        "HBO": "L",
+        "MBA": "X",
+        "HKI": "X"
+      },
+      "c": {}
+    },
+    {
+      "name": "HDR - Connexions à industrialiser (Framework DLP Utilities)",
+      "bold": true,
+      "p": "7",
+      "dm": "ZAR",
+      "dmHl": false,
+      "rafPct": "",
+      "rafJ": "",
+      "tdf": false,
+      "tic": "",
+      "d": "",
+      "cplx": "",
+      "api": false,
+      "ml": false,
+      "comment": "",
+      "hl": "",
+      "id": "p8",
+      "a": {
+        "MBA": "X"
+      },
+      "c": {}
+    },
+    {
+      "name": "LIN - Healthcheck - API LIN",
+      "bold": true,
+      "p": "1",
+      "dm": "PLE",
+      "dmHl": false,
+      "rafPct": "",
+      "rafJ": "10",
+      "tdf": false,
+      "tic": "",
+      "d": "",
+      "cplx": "",
+      "api": false,
+      "ml": false,
+      "comment": "Analyse complete",
+      "hl": "",
+      "id": "p9",
+      "a": {
+        "HKI": "L",
+        "MSBT": "X"
+      },
+      "c": {}
+    },
+    {
+      "name": "DQC-REG déjà déployé + Sollicitation Septembre",
+      "bold": true,
+      "p": "99",
+      "dm": "JLQ",
+      "dmHl": false,
+      "rafPct": "",
+      "rafJ": "",
+      "tdf": false,
+      "tic": "",
+      "d": "",
+      "cplx": "",
+      "api": false,
+      "ml": false,
+      "comment": "",
+      "hl": "",
+      "id": "p10",
+      "a": {
+        "HKI": "L",
+        "MBA": "X"
+      },
+      "c": {}
+    },
+    {
+      "name": "RKR - Fait",
+      "bold": true,
+      "p": "99",
+      "dm": "TWT",
+      "dmHl": false,
+      "rafPct": "",
+      "rafJ": "",
+      "tdf": false,
+      "tic": "",
+      "d": "",
+      "cplx": "",
+      "api": false,
+      "ml": false,
+      "comment": "",
+      "hl": "",
+      "id": "p11",
+      "a": {
+        "HBO": "L"
+      },
+      "c": {}
+    },
+    {
+      "name": "AVE - Archivage des données froides",
+      "bold": true,
+      "p": "3",
+      "dm": "PLE",
+      "dmHl": false,
+      "rafPct": "",
+      "rafJ": "4",
+      "tdf": false,
+      "tic": "",
+      "d": "",
+      "cplx": "",
+      "api": false,
+      "ml": false,
+      "comment": "Stockage + Test + Déploiement",
+      "hl": "",
+      "id": "p12",
+      "a": {
+        "HKI": "L"
+      },
+      "c": {}
+    },
+    {
+      "name": "BPG - Business Partner Grading",
+      "bold": true,
+      "p": "2",
+      "dm": "JLQ",
+      "dmHl": false,
+      "rafPct": "",
+      "rafJ": "",
+      "tdf": false,
+      "tic": "",
+      "d": "",
+      "cplx": "",
+      "api": false,
+      "ml": false,
+      "comment": "Indus POC RISQUES sur DMZR",
+      "hl": "",
+      "id": "p13",
+      "a": {
+        "MBA": "L",
+        "TRR": "X",
+        "HBO": "X",
+        "HME": "X"
+      },
+      "c": {}
+    },
+    {
+      "name": "[COR] Design_Purge des données de plus de 4 ans (phase 2)",
+      "bold": false,
+      "p": "1",
+      "dm": "",
+      "dmHl": false,
+      "rafPct": "",
+      "rafJ": "1",
+      "tdf": false,
+      "tic": "",
+      "d": "",
+      "cplx": "",
+      "api": false,
+      "ml": false,
+      "comment": "",
+      "hl": "",
+      "id": "p14",
+      "a": {
+        "TRR": "X"
+      },
+      "c": {}
+    },
+    {
+      "name": "[COR] Design_data quality",
+      "bold": false,
+      "p": "2",
+      "dm": "",
+      "dmHl": false,
+      "rafPct": "",
+      "rafJ": "3",
+      "tdf": false,
+      "tic": "",
+      "d": "",
+      "cplx": "",
+      "api": false,
+      "ml": false,
+      "comment": "",
+      "hl": "",
+      "id": "p15",
+      "a": {
+        "TRR": "X"
+      },
+      "c": {}
+    },
+    {
+      "name": "[COR] Product_Purge des données de plus de 4 ans (PG)",
+      "bold": false,
+      "p": "1",
+      "dm": "",
+      "dmHl": false,
+      "rafPct": "",
+      "rafJ": "1",
+      "tdf": false,
+      "tic": "",
+      "d": "",
+      "cplx": "",
+      "api": false,
+      "ml": false,
+      "comment": "",
+      "hl": "",
+      "id": "p16",
+      "a": {
+        "TRR": "X"
+      },
+      "c": {}
+    },
+    {
+      "name": "[COR] Product_Data Quality",
+      "bold": false,
+      "p": "2",
+      "dm": "",
+      "dmHl": false,
+      "rafPct": "",
+      "rafJ": "1",
+      "tdf": false,
+      "tic": "",
+      "d": "",
+      "cplx": "",
+      "api": false,
+      "ml": false,
+      "comment": "",
+      "hl": "",
+      "id": "p17",
+      "a": {
+        "TRR": "X"
+      },
+      "c": {}
+    },
+    {
+      "name": "[COR] Bugs sur la structure de la table détails",
+      "bold": false,
+      "p": "",
+      "dm": "",
+      "dmHl": false,
+      "rafPct": "",
+      "rafJ": "?",
+      "tdf": false,
+      "tic": "",
+      "d": "",
+      "cplx": "",
+      "api": false,
+      "ml": false,
+      "comment": "",
+      "hl": "",
+      "id": "p18",
+      "a": {
+        "MYA": "X"
+      },
+      "c": {}
+    },
+    {
+      "name": "[COR] Dédoublonnage",
+      "bold": false,
+      "p": "",
+      "dm": "",
+      "dmHl": false,
+      "rafPct": "",
+      "rafJ": "",
+      "tdf": false,
+      "tic": "",
+      "d": "",
+      "cplx": "",
+      "api": false,
+      "ml": false,
+      "comment": "",
+      "hl": "",
+      "id": "p19",
+      "a": {
+        "MYA": "L"
+      },
+      "c": {}
+    },
+    {
+      "name": "BMT Phase 2",
+      "bold": true,
+      "p": "",
+      "dm": "",
+      "dmHl": false,
+      "rafPct": "",
+      "rafJ": "",
+      "tdf": false,
+      "tic": "",
+      "d": "",
+      "cplx": "",
+      "api": false,
+      "ml": false,
+      "comment": "",
+      "hl": "",
+      "id": "p20",
+      "a": {
+        "MSBT": "X"
+      },
+      "c": {}
+    },
+    {
+      "name": "CAP360",
+      "bold": true,
+      "p": "",
+      "dm": "",
+      "dmHl": false,
+      "rafPct": "",
+      "rafJ": "",
+      "tdf": false,
+      "tic": "",
+      "d": "",
+      "cplx": "",
+      "api": false,
+      "ml": false,
+      "comment": "Lilian sur le sujet pour optimisation Data FR",
+      "hl": "o",
+      "id": "p21",
+      "a": {},
+      "c": {}
+    },
+    {
+      "name": "Transfert de Connaissance AVE",
+      "bold": true,
+      "p": "",
+      "dm": "",
+      "dmHl": false,
+      "rafPct": "",
+      "rafJ": "",
+      "tdf": false,
+      "tic": "",
+      "d": "",
+      "cplx": "",
+      "api": false,
+      "ml": false,
+      "comment": "",
+      "hl": "",
+      "id": "p22",
+      "a": {
+        "HBO": "X"
+      },
+      "c": {}
+    },
+    {
+      "name": "Transfert de Connaissance LIN",
+      "bold": true,
+      "p": "",
+      "dm": "",
+      "dmHl": false,
+      "rafPct": "",
+      "rafJ": "",
+      "tdf": false,
+      "tic": "",
+      "d": "",
+      "cplx": "",
+      "api": false,
+      "ml": false,
+      "comment": "Hend à 80% jusqu'au 22/12 (10 JH)",
+      "hl": "",
+      "id": "p23",
+      "a": {
+        "HKI": "X",
+        "MSBT": "X"
+      },
+      "c": {}
+    },
+    {
+      "name": "Tâches MLOPs",
+      "bold": false,
+      "p": "",
+      "dm": "",
+      "dmHl": false,
+      "rafPct": "",
+      "rafJ": "",
+      "tdf": false,
+      "tic": "",
+      "d": "",
+      "cplx": "",
+      "api": false,
+      "ml": false,
+      "comment": "",
+      "hl": "",
+      "id": "p24",
+      "a": {
+        "MSBT": "X",
+        "MYA": "X",
+        "MHI": "X"
+      },
+      "c": {}
+    }
+  ]
+}
